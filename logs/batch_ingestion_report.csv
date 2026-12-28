@@ -1,0 +1,6 @@
+source,file_name,records,columns,status
+customers,customer_master.csv,5000,4,SUCCESS
+deliveries,delivery_events.csv,20000,5,SUCCESS
+inventory,inventory_events.csv,10000,6,SUCCESS
+orders,orders_batch.csv,25000,9,SUCCESS
+payments,payments_batch.csv,24000,6,SUCCESS

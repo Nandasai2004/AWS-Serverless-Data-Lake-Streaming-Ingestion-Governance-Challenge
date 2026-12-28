@@ -1,0 +1,2 @@
+total_orders,completed_orders,total_customers,total_products,total_revenue,average_order_value,total_discount,orders_with_delivery,delivered_orders,pending_deliveries,failed_deliveries,delivery_success_rate,total_runs,successful_runs,failed_runs,duplicate_runs_skipped,average_duration_seconds,success_rate_percent
+24930,12711,4962,500,142206040.0,11187.64,1269469.0,20000,4949,5001,4981,24.75,6,3,1,2,0.998623,83.33

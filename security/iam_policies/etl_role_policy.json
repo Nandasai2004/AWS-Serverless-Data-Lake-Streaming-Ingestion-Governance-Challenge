@@ -1,0 +1,42 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::metromart-day07-data-lake/raw/*",
+                "arn:aws:s3:::metromart-day07-data-lake/curated/*",
+                "arn:aws:s3:::metromart-day07-data-lake/quarantine/*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:PutObject"
+            ],
+            "Resource": [
+                "arn:aws:s3:::metromart-day07-data-lake/curated/*",
+                "arn:aws:s3:::metromart-day07-data-lake/quarantine/*"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": "s3:ListBucket",
+            "Resource": [
+                "arn:aws:s3:::metromart-day07-data-lake"
+            ],
+            "Condition": {
+                "StringLike": {
+                    "s3:prefix": [
+                        "raw/*",
+                        "curated/*",
+                        "quarantine/*"
+                    ]
+                }
+            }
+        }
+    ]
+}

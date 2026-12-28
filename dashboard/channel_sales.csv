@@ -1,0 +1,4 @@
+channel,total_orders,total_quantity,total_revenue,revenue_percentage
+WEBSITE,4219,18984.0,47507156.0,33.41
+MOBILE,4261,19401.0,47424558.0,33.35
+STORE,4231,18943.0,47274326.0,33.24

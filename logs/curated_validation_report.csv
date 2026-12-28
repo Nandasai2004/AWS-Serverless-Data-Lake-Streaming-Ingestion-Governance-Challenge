@@ -1,0 +1,7 @@
+table,expected_records,parquet_records,status
+orders,24800,24800,PASS
+payments,24000,24000,PASS
+inventory,10000,10000,PASS
+deliveries,20000,20000,PASS
+customers,5000,5000,PASS
+stream_events,5900,5900,PASS

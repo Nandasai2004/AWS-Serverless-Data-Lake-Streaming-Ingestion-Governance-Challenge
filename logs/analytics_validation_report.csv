@@ -1,0 +1,14 @@
+report,status
+daily_sales.csv,PASS
+top_products_sales.csv,PASS
+top_products_quantity.csv,PASS
+unmatched_payments.csv,PASS
+unpaid_orders.csv,PASS
+payment_mismatches.csv,PASS
+inventory_analysis.csv,PASS
+delivery_ageing.csv,PASS
+missing_deliveries.csv,PASS
+data_freshness.csv,PASS
+data_quality_dashboard.csv,PASS
+pipeline_run_quality.csv,PASS
+business_kpis.csv,PASS

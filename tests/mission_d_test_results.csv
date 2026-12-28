@@ -1,0 +1,4 @@
+test_id,scenario,status
+TEST_01,Duplicate delivery,PASS
+TEST_02,Late-arriving records,PASS
+TEST_04,Partial failure and recovery,PASS

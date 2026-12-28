@@ -1,0 +1,7 @@
+file_name,file_exists,checksum_valid,validation_status
+customer_master.csv,True,True,PASS
+delivery_events.csv,True,True,PASS
+inventory_events.csv,True,True,PASS
+orders_batch.csv,True,True,PASS
+payments_batch.csv,True,True,PASS
+stream_events.json,True,True,PASS

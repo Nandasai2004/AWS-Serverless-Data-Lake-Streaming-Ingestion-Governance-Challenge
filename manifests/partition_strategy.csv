@@ -1,0 +1,7 @@
+dataset,raw_partition,curated_partition
+orders,ingest_date,order_date
+payments,ingest_date,payment_date
+inventory,ingest_date,event_date
+deliveries,ingest_date,event_date
+customers,ingest_date,Unpartitioned
+stream,ingest_date,event_date

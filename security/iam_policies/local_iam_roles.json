@@ -1,0 +1,42 @@
+{
+    "IngestionRole": {
+        "raw": [
+            "write"
+        ],
+        "quarantine": [],
+        "curated": [],
+        "catalog": [],
+        "analytics": []
+    },
+    "ETLRole": {
+        "raw": [
+            "read"
+        ],
+        "quarantine": [
+            "read",
+            "write"
+        ],
+        "curated": [
+            "read",
+            "write"
+        ],
+        "catalog": [
+            "read",
+            "write"
+        ],
+        "analytics": []
+    },
+    "AnalystRole": {
+        "raw": [],
+        "quarantine": [],
+        "curated": [
+            "read"
+        ],
+        "catalog": [
+            "read"
+        ],
+        "analytics": [
+            "query"
+        ]
+    }
+}

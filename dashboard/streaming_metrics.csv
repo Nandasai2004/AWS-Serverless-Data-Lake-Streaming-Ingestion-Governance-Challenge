@@ -1,0 +1,2 @@
+total_accepted,late_events,avg_latency_seconds,max_latency_seconds,total_input,rejected_events,duplicate_events,rejection_rate_percent
+5900,295,12988.518644067795,259200.0,6000,50,50,0.83

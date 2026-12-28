@@ -1,0 +1,5 @@
+delivery_status,total_orders,percentage
+IN_TRANSIT,5069,25.34
+PENDING,5001,25.0
+FAILED,4981,24.91
+DELIVERED,4949,24.75

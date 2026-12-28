@@ -1,0 +1,34 @@
+{
+    "project": "MetroMart Data Lake",
+    "implementation": "Local Simulation",
+    "deployment_status": "Not deployed to AWS",
+    "proposed_bucket_name": "metromart-day07-data-lake",
+    "versioning": {
+        "status": "Enabled",
+        "local_equivalent": "Unique delivery ID for every raw arrival"
+    },
+    "encryption": {
+        "algorithm": "aws:kms",
+        "key_management": "AWS KMS",
+        "key_rotation": true,
+        "status": "Proposed AWS configuration"
+    },
+    "public_access_block": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+    },
+    "lifecycle_rules": {
+        "raw": {
+            "archive_after_days": 90,
+            "retention_days": 365
+        },
+        "quarantine": {
+            "retention_days": 90
+        },
+        "curated": {
+            "retention_days": 365
+        }
+    }
+}

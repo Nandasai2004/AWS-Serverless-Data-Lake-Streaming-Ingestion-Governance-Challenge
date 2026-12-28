@@ -1,0 +1,6 @@
+dataset,input_records,accepted_records,rejected_records,duplicate_records,acceptance_rate_percent,reconciliation,rejection_rate_percent,duplicate_rate_percent
+orders,27950,24800,3050,100,88.73,PASS,10.91,0.36
+payments,26950,24000,2950,0,89.05,PASS,10.95,0.0
+inventory,10000,10000,0,0,100.0,PASS,0.0,0.0
+deliveries,20000,20000,0,0,100.0,PASS,0.0,0.0
+customers,5000,5000,0,0,100.0,PASS,0.0,0.0

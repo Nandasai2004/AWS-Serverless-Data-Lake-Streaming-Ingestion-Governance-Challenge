@@ -1,0 +1,7 @@
+,total_orders,unique_orders,total_revenue
+Initial Baseline,24800,24800,140982297.00
+Incremental Load,24900,24900,141953613.00
+Duplicate Replay,24900,24900,141953613.00
+Simulated Failure,24900,24900,141953613.00
+Recovery,24920,24920,142118873.00
+Late Records,24930,24930,142206040.00

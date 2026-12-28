@@ -1,0 +1,31 @@
+{
+    "service": "AWS KMS",
+    "deployment_status": "Design only",
+    "key_alias": "alias/metromart-data-lake",
+    "key_type": "Customer managed symmetric key",
+    "key_owner": "MetroMart Security Administration",
+    "encryption_algorithm": "SSE-KMS",
+    "key_rotation": {
+        "enabled": true,
+        "rotation_period_days": 365
+    },
+    "encryption_at_rest": {
+        "raw": true,
+        "quarantine": true,
+        "curated": true
+    },
+    "encryption_in_transit": "HTTPS/TLS",
+    "key_access": {
+        "IngestionRole": [
+            "kms:GenerateDataKey"
+        ],
+        "ETLRole": [
+            "kms:Decrypt",
+            "kms:GenerateDataKey"
+        ],
+        "AnalystRole": [
+            "kms:Decrypt for authorized curated data"
+        ]
+    },
+    "hardcoded_credentials": false
+}

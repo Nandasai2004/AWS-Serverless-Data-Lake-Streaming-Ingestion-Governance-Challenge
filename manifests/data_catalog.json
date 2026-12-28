@@ -1,0 +1,338 @@
+[
+    {
+        "table_name": "orders",
+        "location": "/Users/gorlamandalanandasai/Desktop/Day07_MetroMart_Hackathon/data/curated/orders",
+        "format": "parquet",
+        "compression": "snappy",
+        "schema": {
+            "fields": [
+                {
+                    "metadata": {},
+                    "name": "customer_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "order_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "product_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "channel",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "order_timestamp",
+                    "nullable": true,
+                    "type": "timestamp"
+                },
+                {
+                    "metadata": {},
+                    "name": "quantity",
+                    "nullable": true,
+                    "type": "integer"
+                },
+                {
+                    "metadata": {},
+                    "name": "unit_price",
+                    "nullable": true,
+                    "type": "decimal(18,2)"
+                },
+                {
+                    "metadata": {},
+                    "name": "discount",
+                    "nullable": true,
+                    "type": "decimal(18,2)"
+                },
+                {
+                    "metadata": {},
+                    "name": "order_status",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "source_system",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "gross_sales",
+                    "nullable": true,
+                    "type": "decimal(20,2)"
+                },
+                {
+                    "metadata": {},
+                    "name": "net_sales",
+                    "nullable": true,
+                    "type": "decimal(20,2)"
+                },
+                {
+                    "metadata": {},
+                    "name": "order_date",
+                    "nullable": true,
+                    "type": "date"
+                }
+            ],
+            "type": "struct"
+        }
+    },
+    {
+        "table_name": "payments",
+        "location": "/Users/gorlamandalanandasai/Desktop/Day07_MetroMart_Hackathon/data/curated/payments",
+        "format": "parquet",
+        "compression": "snappy",
+        "schema": {
+            "fields": [
+                {
+                    "metadata": {},
+                    "name": "payment_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "order_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "payment_timestamp",
+                    "nullable": true,
+                    "type": "timestamp"
+                },
+                {
+                    "metadata": {},
+                    "name": "payment_amount",
+                    "nullable": true,
+                    "type": "decimal(18,2)"
+                },
+                {
+                    "metadata": {},
+                    "name": "payment_status",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "payment_method",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "source_system",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "payment_date",
+                    "nullable": true,
+                    "type": "date"
+                }
+            ],
+            "type": "struct"
+        }
+    },
+    {
+        "table_name": "inventory",
+        "location": "/Users/gorlamandalanandasai/Desktop/Day07_MetroMart_Hackathon/data/curated/inventory",
+        "format": "parquet",
+        "compression": "snappy",
+        "schema": {
+            "fields": [
+                {
+                    "metadata": {},
+                    "name": "event_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "product_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_timestamp",
+                    "nullable": true,
+                    "type": "timestamp"
+                },
+                {
+                    "metadata": {},
+                    "name": "location_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "stock_change",
+                    "nullable": true,
+                    "type": "integer"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_type",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_date",
+                    "nullable": true,
+                    "type": "date"
+                }
+            ],
+            "type": "struct"
+        }
+    },
+    {
+        "table_name": "deliveries",
+        "location": "/Users/gorlamandalanandasai/Desktop/Day07_MetroMart_Hackathon/data/curated/deliveries",
+        "format": "parquet",
+        "compression": "snappy",
+        "schema": {
+            "fields": [
+                {
+                    "metadata": {},
+                    "name": "event_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "order_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_timestamp",
+                    "nullable": true,
+                    "type": "timestamp"
+                },
+                {
+                    "metadata": {},
+                    "name": "delivery_status",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "location_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_date",
+                    "nullable": true,
+                    "type": "date"
+                }
+            ],
+            "type": "struct"
+        }
+    },
+    {
+        "table_name": "customers",
+        "location": "/Users/gorlamandalanandasai/Desktop/Day07_MetroMart_Hackathon/data/curated/customers",
+        "format": "parquet",
+        "compression": "snappy",
+        "schema": {
+            "fields": [
+                {
+                    "metadata": {},
+                    "name": "customer_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "city",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "customer_segment",
+                    "nullable": true,
+                    "type": "string"
+                }
+            ],
+            "type": "struct"
+        }
+    },
+    {
+        "table_name": "stream_events",
+        "location": "/Users/gorlamandalanandasai/Desktop/Day07_MetroMart_Hackathon/data/curated/stream_events",
+        "format": "parquet",
+        "compression": "snappy",
+        "schema": {
+            "fields": [
+                {
+                    "metadata": {},
+                    "name": "event_id",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_type",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_time",
+                    "nullable": true,
+                    "type": "timestamp"
+                },
+                {
+                    "metadata": {},
+                    "name": "ingestion_time",
+                    "nullable": true,
+                    "type": "timestamp"
+                },
+                {
+                    "metadata": {},
+                    "name": "latency_seconds",
+                    "nullable": true,
+                    "type": "double"
+                },
+                {
+                    "metadata": {},
+                    "name": "is_late",
+                    "nullable": true,
+                    "type": "integer"
+                },
+                {
+                    "metadata": {},
+                    "name": "payload",
+                    "nullable": true,
+                    "type": "string"
+                },
+                {
+                    "metadata": {},
+                    "name": "event_date",
+                    "nullable": true,
+                    "type": "date"
+                }
+            ],
+            "type": "struct"
+        }
+    }
+]

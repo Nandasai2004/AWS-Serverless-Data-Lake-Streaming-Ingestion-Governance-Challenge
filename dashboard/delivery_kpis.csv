@@ -1,0 +1,2 @@
+orders_with_delivery,delivered_orders,pending_deliveries,failed_deliveries,delivery_success_rate
+20000,4949,5001,4981,24.75
